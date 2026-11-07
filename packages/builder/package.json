@@ -1,0 +1,17 @@
+{
+  "name": "@access-layer/builder",
+  "version": "1.0.0",
+  "main": "dist/builder.js",
+  "types": "dist/builder.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
+
