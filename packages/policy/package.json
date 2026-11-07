@@ -1,6 +1,7 @@
 {
   "name": "@access-layer/policy",
   "version": "1.0.0",
+  "type": "module",
   "main": "dist/policyEngine.js",
   "types": "dist/policyEngine.d.ts",
   "scripts": {

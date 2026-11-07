@@ -1,6 +1,7 @@
 {
   "name": "@access-layer/signer",
   "version": "1.0.0",
+  "type": "module",
   "main": "dist/signerWorker.js",
   "types": "dist/signerWorker.d.ts",
   "scripts": {

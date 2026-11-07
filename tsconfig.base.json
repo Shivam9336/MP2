@@ -7,7 +7,15 @@
     "strict": true,
     "skipLibCheck": true,
     "declaration": true,
-    "sourceMap": true
+    "sourceMap": true,
+    "baseUrl": ".",
+    "paths": {
+      "@access-layer/config": ["./packages/config/src/networks.ts"],
+      "@access-layer/policy": ["./packages/policy/src/policyEngine.ts"],
+      "@access-layer/builder": ["./packages/builder/src/builder.ts"],
+      "@access-layer/verifier": ["./packages/verifier/src/verifier.ts"],
+      "@access-layer/signer": ["./packages/signer/src/signerWorker.ts"],
+      "@access-layer/orchestrator": ["./packages/orchestrator/src/auditLog.ts"]
+    }
   }
 }
-

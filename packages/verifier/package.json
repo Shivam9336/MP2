@@ -1,6 +1,7 @@
 {
   "name": "@access-layer/verifier",
   "version": "1.0.0",
+  "type": "module",
   "main": "dist/verifier.js",
   "types": "dist/verifier.d.ts",
   "scripts": {

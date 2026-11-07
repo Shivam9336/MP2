@@ -1,6 +1,7 @@
 {
   "name": "@access-layer/orchestrator",
   "version": "1.0.0",
+  "type": "module",
   "main": "dist/auditLog.js",
   "types": "dist/auditLog.d.ts",
   "scripts": {
