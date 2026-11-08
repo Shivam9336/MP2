@@ -1,16 +1,23 @@
 {
-  "name": "access-layer-monorepo",
+  "name": "ef-access-layer",
   "version": "1.0.0",
-  "type": "module",
   "private": true,
+  "type": "module",
+  "description": "Private, user-controlled AI access layer for Ethereum wallets (Inter IIT 15.0, EF PS)",
+  "packageManager": "pnpm@9.0.0",
   "engines": {
     "node": ">=24.0.0"
   },
-  "packageManager": "pnpm@9.0.0",
   "scripts": {
-    "build": "pnpm -r run build",
-    "test": "pnpm -r run test",
-    "anvil": "\"%USERPROFILE%\\.foundry\\bin\\anvil.exe\" --hardfork prague --port 8545",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "fuzz-ci": "vitest run --mode fuzz packages/harness/test/c4",
+    "schemas": "node packages/interfaces/scripts/export-schemas.ts",
+    "invariants:doc": "node packages/interfaces/scripts/invariants-doc.ts",
+    "check": "pnpm typecheck && pnpm test",
+    "build": "tsc --noEmit -p tsconfig.json",
+    "anvil": "anvil --hardfork prague --port 8545",
     "test:policy": "tsx packages/policy/src/runPolicySamples.ts",
     "test:policy:anvil": "tsx packages/policy/src/runPolicySamples.ts --network=anvil",
     "test:policy:sepolia": "tsx packages/policy/src/runPolicySamples.ts --network=sepolia",
@@ -19,13 +26,14 @@
     "interactive": "tsx packages/orchestrator/src/runInteractivePipeline.ts"
   },
   "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "24.19.2",
     "better-sqlite3-multiple-ciphers": "^11.8.0",
     "ethers": "^6.13.0",
     "tsx": "^4.23.15",
-    "typescript": "^5.6.0",
-    "viem": "^2.21.0"
-  },
-  "dependencies": {
+    "typescript": "5.9.3",
+    "viem": "^2.21.0",
+    "vitest": "5.1.0",
     "zod": "^4.6.7"
   }
 }

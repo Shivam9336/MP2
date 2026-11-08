@@ -1,20 +1,17 @@
 {
-  "name": "@access-layer/policy",
-  "version": "1.0.0",
+  "name": "@ef/policy",
+  "version": "0.0.0",
+  "private": true,
   "type": "module",
-  "main": "dist/policyEngine.js",
-  "types": "dist/policyEngine.d.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./policyEngine.js": "./src/policyEngine.ts"
+  },
   "scripts": {
-    "build": "tsc",
     "samples": "tsx src/runPolicySamples.ts"
   },
   "dependencies": {
+    "@ef/interfaces": "workspace:*",
     "viem": "^2.21.0"
-  },
-  "devDependencies": {
-    "@types/node": "^22.0.0",
-    "tsx": "^4.19.0",
-    "typescript": "^5.6.0"
   }
 }
-

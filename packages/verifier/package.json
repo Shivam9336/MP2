@@ -1,20 +1,17 @@
 {
-  "name": "@access-layer/verifier",
-  "version": "1.0.0",
+  "name": "@ef/verifier",
+  "version": "0.0.0",
+  "private": true,
   "type": "module",
-  "main": "dist/verifier.js",
-  "types": "dist/verifier.d.ts",
-  "scripts": {
-    "build": "tsc"
+  "exports": {
+    ".": "./src/index.ts",
+    "./verifier.js": "./src/verifier.ts",
+    "./k6PostVerify.js": "./src/k6PostVerify.ts"
   },
   "dependencies": {
-    "@access-layer/builder": "workspace:*",
+    "@ef/builder": "workspace:*",
+    "@ef/interfaces": "workspace:*",
     "ethers": "^6.13.0",
     "viem": "^2.21.0"
-  },
-  "devDependencies": {
-    "@types/node": "^22.0.0",
-    "typescript": "^5.6.0"
   }
 }
-

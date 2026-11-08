@@ -1,24 +1,28 @@
 {
+  "extends": "./tsconfig.base.json",
   "compilerOptions": {
-    "target": "ES2022",
-    "module": "NodeNext",
-    "moduleResolution": "NodeNext",
-    "esModuleInterop": true,
-    "strict": true,
-    "skipLibCheck": true,
-    "declaration": true,
-    "sourceMap": true,
     "baseUrl": ".",
     "paths": {
+      "@ef/interfaces": ["packages/interfaces/src/index.ts"],
       "@access-layer/interfaces": ["packages/interfaces/src/index.ts"],
+      "@ef/config": ["packages/config/src/networks.ts"],
       "@access-layer/config": ["packages/config/src/networks.ts"],
+      "@ef/policy": ["packages/policy/src/policyEngine.ts"],
       "@access-layer/policy": ["packages/policy/src/policyEngine.ts"],
+      "@ef/builder": ["packages/builder/src/builder.ts"],
       "@access-layer/builder": ["packages/builder/src/builder.ts"],
+      "@ef/verifier": ["packages/verifier/src/verifier.ts"],
       "@access-layer/verifier": ["packages/verifier/src/verifier.ts"],
+      "@ef/signer": ["packages/signer/src/signerWorker.ts"],
       "@access-layer/signer": ["packages/signer/src/signerWorker.ts"],
+      "@ef/orchestrator": ["packages/orchestrator/src/auditLog.ts"],
       "@access-layer/orchestrator": ["packages/orchestrator/src/auditLog.ts"]
     }
   },
-  "include": ["packages/**/*"]
+  "include": [
+    "packages/*/src/**/*.ts",
+    "packages/*/test/**/*.ts",
+    "packages/*/scripts/**/*.ts",
+    "vitest.config.ts"
+  ]
 }
-

@@ -1,20 +1,16 @@
 {
-  "name": "@access-layer/orchestrator",
-  "version": "1.0.0",
+  "name": "@ef/orchestrator",
+  "version": "0.0.0",
+  "private": true,
   "type": "module",
-  "main": "dist/auditLog.js",
-  "types": "dist/auditLog.d.ts",
-  "scripts": {
-    "build": "tsc"
+  "exports": {
+    ".": "./src/index.ts",
+    "./auditLog.js": "./src/auditLog.ts",
+    "./egressGateway.js": "./src/egressGateway.ts"
   },
   "dependencies": {
+    "@ef/interfaces": "workspace:*",
     "better-sqlite3-multiple-ciphers": "^11.8.0",
     "viem": "^2.21.0"
-  },
-  "devDependencies": {
-    "@types/better-sqlite3": "^7.6.11",
-    "@types/node": "^22.0.0",
-    "typescript": "^5.6.0"
   }
 }
-

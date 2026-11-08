@@ -1,18 +1,13 @@
 {
-  "name": "@access-layer/config",
-  "version": "1.0.0",
+  "name": "@ef/config",
+  "version": "0.0.0",
+  "private": true,
   "type": "module",
-  "main": "dist/networks.js",
-  "types": "dist/networks.d.ts",
-  "scripts": {
-    "build": "tsc"
+  "exports": {
+    ".": "./src/index.ts",
+    "./networks.js": "./src/networks.ts"
   },
   "dependencies": {
     "viem": "^2.21.0"
-  },
-  "devDependencies": {
-    "@types/node": "^22.0.0",
-    "typescript": "^5.6.0"
   }
 }
-
