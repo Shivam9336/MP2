@@ -10,6 +10,7 @@
     "sourceMap": true,
     "baseUrl": ".",
     "paths": {
+      "@access-layer/interfaces": ["packages/interfaces/src/index.ts"],
       "@access-layer/config": ["packages/config/src/networks.ts"],
       "@access-layer/policy": ["packages/policy/src/policyEngine.ts"],
       "@access-layer/builder": ["packages/builder/src/builder.ts"],
