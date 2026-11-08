@@ -85,3 +85,4 @@ export interface ResolvedPolicyInput {
   withinActiveDelegationScope: boolean;
   verifierPassedForSession?: boolean;
 }
+

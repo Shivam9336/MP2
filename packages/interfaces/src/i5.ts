@@ -21,3 +21,4 @@ export const SimulatedBundleSchema = z.object({
   simulation_mode: z.enum(['fork', 'local']),
 });
 export type SimulatedBundle = z.infer<typeof SimulatedBundleSchema>;
+

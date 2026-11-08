@@ -11,11 +11,12 @@
     "build": "pnpm -r run build",
     "test": "pnpm -r run test",
     "anvil": "\"%USERPROFILE%\\.foundry\\bin\\anvil.exe\" --hardfork prague --port 8545",
-    "test:policy": "npx --yes tsx packages/policy/src/runPolicySamples.ts",
-    "test:policy:anvil": "npx --yes tsx packages/policy/src/runPolicySamples.ts --network=anvil",
-    "test:policy:sepolia": "npx --yes tsx packages/policy/src/runPolicySamples.ts --network=sepolia",
-    "demo:anvil": "npx --yes tsx packages/orchestrator/src/runPipelineDemo.ts anvil",
-    "demo:sepolia": "npx --yes tsx packages/orchestrator/src/runPipelineDemo.ts sepolia"
+    "test:policy": "tsx packages/policy/src/runPolicySamples.ts",
+    "test:policy:anvil": "tsx packages/policy/src/runPolicySamples.ts --network=anvil",
+    "test:policy:sepolia": "tsx packages/policy/src/runPolicySamples.ts --network=sepolia",
+    "demo:anvil": "tsx packages/orchestrator/src/runPipelineDemo.ts anvil",
+    "demo:sepolia": "tsx packages/orchestrator/src/runPipelineDemo.ts sepolia",
+    "interactive": "tsx packages/orchestrator/src/runInteractivePipeline.ts"
   },
   "devDependencies": {
     "better-sqlite3-multiple-ciphers": "^11.8.0",
